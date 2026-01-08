@@ -1,0 +1,13 @@
+/home/runner/work/openmrs-module-dhisconnector/openmrs-module-dhisconnector/omod/src/main/java/org/openmrs/module/dhisconnector/web/resource/DHISAttributeCombosResource.java
+/home/runner/work/openmrs-module-dhisconnector/openmrs-module-dhisconnector/omod/src/main/java/org/openmrs/module/dhisconnector/web/resource/LocationMappingResource.java
+/home/runner/work/openmrs-module-dhisconnector/openmrs-module-dhisconnector/omod/src/main/java/org/openmrs/module/dhisconnector/web/resource/DHISCategoryCombosResource.java
+/home/runner/work/openmrs-module-dhisconnector/openmrs-module-dhisconnector/omod/src/main/java/org/openmrs/module/dhisconnector/web/resource/DHISOrganisationUnitResource.java
+/home/runner/work/openmrs-module-dhisconnector/openmrs-module-dhisconnector/omod/src/main/java/org/openmrs/module/dhisconnector/web/resource/DHISDataSetsResource.java
+/home/runner/work/openmrs-module-dhisconnector/openmrs-module-dhisconnector/omod/src/main/java/org/openmrs/module/dhisconnector/web/resource/DHISDataValueSetsResource.java
+/home/runner/work/openmrs-module-dhisconnector/openmrs-module-dhisconnector/omod/src/main/java/org/openmrs/module/dhisconnector/web/resource/MappingResource.java
+/home/runner/work/openmrs-module-dhisconnector/openmrs-module-dhisconnector/omod/src/main/java/org/openmrs/module/dhisconnector/extension/html/AdminList.java
+/home/runner/work/openmrs-module-dhisconnector/openmrs-module-dhisconnector/omod/src/main/java/org/openmrs/module/dhisconnector/web/resource/PeriodIndicatorReportsResource.java
+/home/runner/work/openmrs-module-dhisconnector/openmrs-module-dhisconnector/omod/src/main/java/org/openmrs/module/dhisconnector/web/resource/DHISDataSetElementResource.java
+/home/runner/work/openmrs-module-dhisconnector/openmrs-module-dhisconnector/omod/src/main/java/org/openmrs/module/dhisconnector/web/resource/DHISDataElementsResource.java
+/home/runner/work/openmrs-module-dhisconnector/openmrs-module-dhisconnector/omod/src/main/java/org/openmrs/module/dhisconnector/web/controller/DHISConnectorController.java
+/home/runner/work/openmrs-module-dhisconnector/openmrs-module-dhisconnector/omod/src/main/java/org/openmrs/module/dhisconnector/web/controller/DHISConnectorRestController.java
